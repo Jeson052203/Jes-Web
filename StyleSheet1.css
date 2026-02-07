@@ -1,0 +1,161 @@
+﻿body
+{
+    background-image:url("32.jpg");
+    background-blend-mode: color-burn;
+    height: 100%;
+    text-align: center; 
+    text-decoration: blue;
+    background-size:cover;
+    
+
+}
+
+.myself {
+    background-color:red;
+    background-blend-mode: color-burn;
+    border-style: solid;
+    border-color: white;
+    height: 20px;
+    width: 150px;
+    border-radius: 20px 20px 20px 20px; 
+    text-align: center;
+    position: absolute;
+    margin-top: 300px;
+    margin-left: 120px;
+    color: white;
+}
+
+    .myself:hover {
+        transition-duration: 0.4s;
+        background-color: white
+        color:black;
+        padding: 10px;
+    }
+
+.likes {
+    background-color:yellow;
+    border-style: solid;
+    border-color: white;
+    height: 20px;
+    width: 150px;
+    border-radius: 20px 20px 20px 20px;
+    text-align: center;
+    margin-left: 120px;
+    color: white;
+}
+
+    .likes:hover {
+        transition-duration: 0.4s;
+        background-color: white;
+        color: black;
+        padding: 10px;
+    }
+
+.one {
+    margin-left: 200px;
+    position: absolute;
+    margin-top: 300px;
+}
+
+.dislikes {
+    background-color:green;
+    border-style: solid;
+    border-color: white;
+    height: 20px;
+    width: 200px;
+    border-radius: 20px 20px 20px 20px;
+    text-align: center;
+    margin-top: 300px;
+    margin-left: 120px;
+    color: white;
+}
+
+    .dislikes:hover {
+        transition-duration: 0.4s;
+        background-color: white;
+        color: blue
+        padding: 10px;
+    }
+
+.two {
+    margin-left: 400px;
+    position: absolute;
+}
+
+.hobbies {
+    background-color:skyblue;
+    border-style: solid;
+    border-color: white;
+    height: 20px;
+    width: 150px;
+    border-radius: 20px 20px 20px 20px;
+    text-align: center;
+    margin-top: 300px;
+    margin-left: 120px;
+    color: white;
+}
+
+    .hobbies:hover {
+        transition-duration: 0.4s;
+        background-color: white;
+        color: black;
+        padding: 10px;
+    }
+
+.three {
+    margin-left: 650px;
+    position: absolute;
+}
+
+.unf {
+    background-color:darkblue;
+    border-style: solid;
+    border-color: white;
+    height: 20px;
+    width: 250px;
+    border-radius: 20px 20px 20px 20px;
+    text-align: center;
+    margin-top: 300px;
+    margin-left: 120px;
+    color: white;
+}
+
+.unf:hover {
+    transition-duration: 0.4s;
+    background-color: white;
+    color: black;
+    padding: 10px;
+}
+
+.four {
+    margin-left: 850px;
+    position: absolute;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+td {
+    color: white;
+    border-color:blue;
+    background-color:red;
+}
+
+table {
+    border-color:black;
+    background-color: greenyellow;
+    position: absolute;
+    margin-top: 600px;
+    margin-left: 520px;
+}
+
+
+marquee{
+    width: 100%;
+    padding 50px 10;
+    font-size: 20px;
+    color: white;
+    text-shadow: 5px 5px 5px blue;
+}
